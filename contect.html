@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="he"  dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="contect.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="continar">
+    <header>
+        <h2>הגינה של מיכל</h2>
+        <nav><a class="a" href="main.html">בית</a> <a class="a b" href="#">צור קשר</a></nav>
+    </header>
+    <main>
+        <div class="top-main">
+        <h1 class="header">נשמח לשמוע מכם</h1>
+        <p class="body" >שאלות על טיפול בצמחים-הזמנות ומשלוחים-כל התשובות כאן</p>
+     </div>
+     <section class="info">
+            <div class="info-header">
+            <h2>מגיעים אלינו</h2>
+            </div>
+            <div class="blok-info-card">
+            <div class="info-card">
+                <p>כתובת</p>
+                <h3>רחוב הגפן 12</h3>
+            </div>
+            <div class="info-card">
+                <p>שעות פתיחה</p>
+                <h3>'א - ה 19:00-09:00</h3>
+            </div>
+            <div class="info-card">
+                <p>שישי</p>
+                <h3>'14:00-09:00</h3>
+            </div>
+            <div class="info-card">
+                <p>טלפון</p>
+                <h3>03-1234567</h3>
+            </div>
+            </div>
+        </section>
+        <section class="contect">
+            <div class="form-header">
+                <h2>השאירו פרטים ונחזור אליכם</h2>
+                <p>מתלבטים איזה צבע מתאים לבית שלכם? מילאו את הפרטים ונציגנו יחזרו אליכם בהקדם</p>
+            </div>
+            <form action="/contect" method="post">
+            <div class="form ">  
+            <label for="full-name">שם מלא</label>
+            <input type="text" id="full-name" name="Name" placeholder="נתנאל בן זקן" required minlength="4">
+            </div>
+            <div class="form">  
+            <label for="email">אימיל לחזרה</label>
+            <input type="email" id="email" name="email" placeholder="you@example" required>
+            </div>
+             <div class="form">   
+            <label for="selection">איך נוכל לעזור?</label>
+            <select name="help" id="selection">
+                <option value="General question">שאלה כללית</option>
+                <option value="Storage conditions">תנאי איחסון</option>
+                <option value="Irrigation conditions">תנאי השקיה</option>
+                <option value="Purpose of the acquisition">מטרת הרכישה</option>
+            </select>
+             </div>
+            <div class="form">  
+            <label for="story">ספרו לנו קצת ?</label>
+            <textarea name="story" id="story" placeholder="מחפשת צמח לפינת אוכל..."></textarea>
+            </div>
+            <button class="B" type="submit">שליחת הפניה</button>
+            </form>
+        </section>
+    </main>
+    </div>
+    <footer>
+        <nav><a href="#">צור קשר</a> 
+        <a class="footer-contect" href="main.html">בית</a>
+        </nav>
+        <p>הגינה של מיכל</p>
+    </footer>
+    
+</body>
+</html>
